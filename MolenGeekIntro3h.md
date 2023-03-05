@@ -28,7 +28,9 @@ Must know for the hackathon:
     
 - What is the game jam about ?
   - No Code gamejam
-  - 
+  - Learn how to make VR project
+  - Try game and learn what is the Quest 2
+  - Familiarize with the device.
 
 - How to prepare to the game jam
   - Install Unity at home 15Go 2021.3.19f1 LTS
