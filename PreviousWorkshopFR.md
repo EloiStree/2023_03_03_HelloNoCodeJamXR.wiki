@@ -1,4 +1,3 @@
-d
 
 
 ## Previous workshop 
@@ -12,7 +11,6 @@ d
     - https://github.com/EloiStree/HelloUnityForArtists/wiki/ToDoToday
 - Hello Unity VR (Question to Redirecton)
   - https://github.com/EloiStree/HelloVirtualReality/wiki/QTR%230001
-
 - Hello Painting Jam
   - https://github.com/EloiStree/HelloPaintingJam/wiki
   - https://www.youtube.com/playlist?list=PLTFXrECXb08YtdrO1Fiu1y0EwcPKrpKrc
