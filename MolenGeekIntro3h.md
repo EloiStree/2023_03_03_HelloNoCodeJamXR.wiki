@@ -1,4 +1,7 @@
 
+[Previous workshop(s) (FR)](https://github.com/EloiStree/2023_03_03_HelloNoCodeJamXR/wiki/PreviousWorkshopFR)
+
+
 Must know for the hackathon:
 - What is the Quest 2 ?
   - The classic, what is VR ?
