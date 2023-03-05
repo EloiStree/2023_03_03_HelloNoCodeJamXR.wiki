@@ -1,8 +1,9 @@
 
 
-Oculus Store
-Oculus Lab
-SideQuest
+Find game and install them:
+- Oculus Store
+- Oculus Lab
+- SideQuest
 
 
 
