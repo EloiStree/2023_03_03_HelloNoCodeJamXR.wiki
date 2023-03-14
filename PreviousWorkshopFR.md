@@ -8,7 +8,7 @@
 - Hello Virtual Reality
   - Learn about Unity with VR
   - https://github.com/EloiStree/HelloVirtualReality/wiki
-- Hell Unity For Artists
+- Hello Unity For Artists
   - Learn about Unity basic as beginner artist
   - https://github.com/EloiStree/HelloUnityForArtists/wiki
     - https://github.com/EloiStree/HelloUnityForArtists/wiki/ToDoToday
