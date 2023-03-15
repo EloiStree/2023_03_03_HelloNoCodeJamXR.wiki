@@ -72,6 +72,8 @@ To bring:
       - Can you understand unity menu enough to tweak the project to you favor
     - Can you build the application on Unity and see the result.
     - Can you import 2D or video asset in your Unity ?
+    - Special:
+      - How to export asset from a project to an other in the old Unity Way 🚧
   - Quest 🚧
     - Do you understand the menu of the Quest
     - Do you understand the Guardian and the Quest in general
@@ -110,7 +112,8 @@ To bring:
       - Hard: import MRTK or VRTK in an empty project. Build it on the Quest.
          - Play with it, look what it look like in Unity and modify it  to see if you understand.
          - Very hard for beginner: Learn to import it in the given project of the workshop and use it.
-
-  
+      - Learn to Git your project on GitHub
+         - Medium: Create a git repository at root and the git ignore
+         - Hard: Create a git package for the package manager of Unity
 
 
