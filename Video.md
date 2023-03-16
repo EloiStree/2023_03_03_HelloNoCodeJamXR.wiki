@@ -7,6 +7,6 @@ Part 1: Installer tout ce qui est necessaire pour commencer, (FR): https://youtu
 Part 2: Vérifier que le project d'example fonction sur votre PC et sur le Quest.  https://youtu.be/incoming
 
 
-Part 3: Dessiner une pièce et l'importé dans Unity pour y ajouer une image et une vidéo
+Part 3: Dessiner une pièce et l'importé dans Unity pour y ajouer une image et une vidéo  https://youtu.be/incoming
 
 
