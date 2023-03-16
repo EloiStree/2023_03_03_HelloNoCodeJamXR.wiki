@@ -12,3 +12,5 @@ Part 3: Dessiner une pièce et l'importé dans Unity pour y ajouer une image et 
 Part 4: Measure
 
 Part 5: Git
+
+Part 6: Export asset from non VR project to VR project.
