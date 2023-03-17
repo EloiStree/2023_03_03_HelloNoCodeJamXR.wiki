@@ -15,6 +15,15 @@ Video avec Mohamed en français tutorial 📹:
   - 6) Mettre en place SteamVR sur son SideQuest / 1 heure 19 minutes
 
 - 2 Quest and Link: https://youtu.be/-HNVRcIFW5Q
+  - 1) Télécharger le projet par défaut / 0:15 
+  - 2) Télécharger l'APK pour SideQuest / 3:35
+  - 3) Test du projet par défaut / 8:00
+  - 4) Comment faire pour voir le jeu grace au wifi / 9:30
+  - 5) Comment redessiner l'espace de jeu sur le SideQuest / 13:20
+  - 6) Ouvrir le projet par défaut sur Unity / 19:30
+  - 7) Récuperer les fichiers du Quest sur l'application de  l'ordinateur / 21:40
+  - 8) Extraire l'APK du Quest pour l'envoyer sur un autre Quest / 23:00
+  - 9) Projet par défaut sur Unity / 30:00
 
 - 3 What is Unity and how to build: https://youtu.be/EO9D6V8pOHc
   - 0 => 7 minutes  Oculus Link avec Unity
